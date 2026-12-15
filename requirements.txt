@@ -1,0 +1,15 @@
+# Core dependencies
+pydantic==2.11.*
+pydantic-settings==2.10.*
+python-dotenv==1.1.*
+requests==2.32.*
+urllib3==2.5.*
+
+# API dependencies
+fastapi==0.120.*
+uvicorn[standard]==0.35.*
+websockets==15.0.1
+
+# MT5 dependencies
+# mt5linux==0.1.*  # Only available when running in Docker/Wine environment
+# Note: MetaTrader5 package is installed in Wine environment
