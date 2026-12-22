@@ -6,7 +6,7 @@
 pytest==8.4.*
 pytest-cov==7.0.*
 pytest-asyncio==1.2.*
-httpx==0.28.*  # For FastAPI testing
+httpx==0.29.*  # For FastAPI testing
 
 # Code quality
 black==25.9.*
